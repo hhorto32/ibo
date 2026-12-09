@@ -1,0 +1,14 @@
+{
+  "name": "94106543416f41b4",
+  "main": "94106543416f41b4@585.js",
+  "version": "585.0.0",
+  "homepage": "https://observablehq.com/d/94106543416f41b4",
+  "author": {
+    "name": "INFO 616",
+    "url": "https://observablehq.com/@info-616"
+  },
+  "type": "module",
+  "peerDependencies": {
+    "@observablehq/runtime": "4 - 5"
+  }
+}
