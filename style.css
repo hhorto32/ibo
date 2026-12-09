@@ -1,0 +1,12 @@
+body { margin: 0; background: #fff; color: #1b1e23; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+nav.tabs { position: sticky; top: 0; z-index: 10; background: #fff; border-bottom: 1px solid #ddd; }
+nav.tabs div { max-width: 1000px; margin: 0 auto; padding: 0 1.25rem; display: flex; gap: .25rem; overflow-x: auto; }
+nav.tabs a { padding: .8rem 1rem; color: #555; text-decoration: none; border-bottom: 3px solid transparent; white-space: nowrap; }
+nav.tabs a:hover { color: #1b1e23; }
+nav.tabs a.active { color: #287271; border-bottom-color: #287271; font-weight: 600; }
+main { max-width: 1000px; margin: 0 auto; padding: 1rem 1.25rem 4rem; }
+main > div { margin: 1.25rem 0; overflow-x: auto; }
+h1 { font-size: 2rem; line-height: 1.2; margin-top: 2rem; }
+h2 { margin-top: 2rem; }
+h3 { font-size: 1.05rem; margin: 1rem 0 .25rem; }
+svg { max-width: 100%; height: auto; }

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IB Exam Focus Areas</title>
+<link rel="stylesheet" href="./inspector.css">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<nav class="tabs"><div>
+  <a href="./index.html">Final Project</a>
+  <a href="./race.html" class="active">Exam Focus Areas</a>
+</div></nav>
+<main id="notebook"></main>
+<script type="module">
+import {Runtime, Inspector} from "./runtime.js";
+import define from "./race/race.js";
+new Runtime().module(define, Inspector.into(document.querySelector("#notebook")));
+</script>
+</body>
+</html>
