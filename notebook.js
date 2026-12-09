@@ -1,6 +1,6 @@
 // Final Project – converted from https://observablehq.com/@haley-horton/final-project
 
-const _1 = (md) => md`# Final Project`;
+const _1 = (md) => md`# IB -Data in Pictures`;
 
 const _2 = (md) => md`## What is IB?
 The International Baccalaureate Diploma program is a two year college preparatory curriculum. It culminates in students sitting 2-3 exams per course as well as writing an 10 page essay per course. Each exam is worth up to 7 marks - a perfect score is 7 marks. To pass the diploma, students take 5 courses and three pre-set extracurricular assignments (a service oriented project, a philosophy course and the last is a long essay). All students have to take math - which has two different foci and two levels for each (total of 4 courses). The two foci are:
