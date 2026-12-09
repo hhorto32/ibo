@@ -1,4 +1,4 @@
-body { margin: 0; background: #EED9C4; color: ##575d73; font: 14px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+body { margin: 0; background: #EED9C4; color: ##575d73; font: 14px/1.6 system-ui, -apple-system, "Arial", sans-serif; }
 nav.tabs { position: sticky; top: 0; z-index: 10; background: #fff; border-bottom: 1px solid #ddd; }
 nav.tabs div { max-width: 1000px; margin: 0 auto; padding: 0 1.25rem; display: flex; gap: .25rem; overflow-x: auto; }
 nav.tabs a { padding: .8rem 1rem; color: #555; text-decoration: none; border-bottom: 3px solid transparent; white-space: nowrap; }
