@@ -1,0 +1,153 @@
+region,country,value
+IB Americas,ANTIGUA AND BARBUDA,15
+IB Americas,ARGENTINA,243
+IB Americas,BAHAMAS,70
+IB Americas,BARBADOS,19
+IB Americas,BERMUDA,84
+IB Americas,BOLIVIA,10
+IB Americas,BRAZIL,1337
+IB Americas,BRITISH VIRGIN ISLANDS,22
+IB Americas,CANADA,13454
+IB Americas,CAYMAN ISLANDS,49
+IB Americas,CHILE,1497
+IB Americas,COLOMBIA,1963
+IB Americas,COSTA RICA,401
+IB Americas,CURAÇAO,22
+IB Americas,DOMINICAN REPUBLIC,273
+IB Americas,ECUADOR,1975
+IB Americas,EL SALVADOR,204
+IB Americas,GUATEMALA,10
+IB Americas,HONDURAS,125
+IB Americas,JAMAICA,95
+IB Americas,MEXICO,4756
+IB Americas,NICARAGUA,16
+IB Americas,PANAMA,195
+IB Americas,PERU,148
+IB Americas,PUERTO RICO,97
+IB Americas,SINT MAARTEN (DUTCH PART),21
+IB Americas,UNITED STATES,104132
+IB Americas,URUGUAY,73
+IB Americas,VENEZUELA,314
+IB Americas,VIRGIN ISLANDS (U.S.),21
+IB Asia-Pacific,AUSTRALIA,283
+IB Asia-Pacific,BANGLADESH,144
+IB Asia-Pacific,BRUNEI DARUSSALAM,95
+IB Asia-Pacific,CAMBODIA,250
+IB Asia-Pacific,CHINA,5106
+IB Asia-Pacific,FIJI,10
+IB Asia-Pacific,GUAM,56
+IB Asia-Pacific,HONG KONG,2912
+IB Asia-Pacific,INDIA,6265
+IB Asia-Pacific,INDONESIA,2470
+IB Asia-Pacific,JAPAN,800
+IB Asia-Pacific,LAOS,30
+IB Asia-Pacific,MACAO,102
+IB Asia-Pacific,MALAYSIA,720
+IB Asia-Pacific,MONGOLIA,283
+IB Asia-Pacific,MYANMAR,60
+IB Asia-Pacific,NEPAL,184
+IB Asia-Pacific,NEW ZEALAND,34
+IB Asia-Pacific,PAKISTAN,442
+IB Asia-Pacific,PHILIPPINES,866
+IB Asia-Pacific,SINGAPORE,2250
+IB Asia-Pacific,SOUTH KOREA,603
+IB Asia-Pacific,SRI LANKA,22
+IB Asia-Pacific,TAIWAN,522
+IB Asia-Pacific,THAILAND,1266
+IB Asia-Pacific,VIETNAM,810
+"IB Africa, Europe and Middle East",ALBANIA,94
+"IB Africa, Europe and Middle East",ANDORRA,61
+"IB Africa, Europe and Middle East",ANGOLA,27
+"IB Africa, Europe and Middle East",ARMENIA,207
+"IB Africa, Europe and Middle East",AUSTRIA,789
+"IB Africa, Europe and Middle East",AZERBAIJAN,235
+"IB Africa, Europe and Middle East",BAHRAIN,600
+"IB Africa, Europe and Middle East",BELGIUM,367
+"IB Africa, Europe and Middle East",BOSNIA AND HERZEGOVINA,197
+"IB Africa, Europe and Middle East",BOTSWANA,10
+"IB Africa, Europe and Middle East",BULGARIA,196
+"IB Africa, Europe and Middle East",BURKINA FASO,46
+"IB Africa, Europe and Middle East",BURUNDI,21
+"IB Africa, Europe and Middle East",CAMEROON,138
+"IB Africa, Europe and Middle East",CONGO,10
+"IB Africa, Europe and Middle East",CONGO (DEMOCRATIC REPUBLIC OF THE),76
+"IB Africa, Europe and Middle East",CÔTE D'IVOIRE,162
+"IB Africa, Europe and Middle East",CROATIA,117
+"IB Africa, Europe and Middle East",CUBA,17
+"IB Africa, Europe and Middle East",CYPRUS,81
+"IB Africa, Europe and Middle East",CZECHIA,562
+"IB Africa, Europe and Middle East",DENMARK,1115
+"IB Africa, Europe and Middle East",EGYPT,1054
+"IB Africa, Europe and Middle East",ESTONIA,126
+"IB Africa, Europe and Middle East",ESWATINI,32
+"IB Africa, Europe and Middle East",ETHIOPIA,131
+"IB Africa, Europe and Middle East",FINLAND,687
+"IB Africa, Europe and Middle East",FRANCE,713
+"IB Africa, Europe and Middle East",GABON,32
+"IB Africa, Europe and Middle East",GEORGIA,183
+"IB Africa, Europe and Middle East",GERMANY,2371
+"IB Africa, Europe and Middle East",GHANA,308
+"IB Africa, Europe and Middle East",GREECE,878
+"IB Africa, Europe and Middle East",GUERNSEY,66
+"IB Africa, Europe and Middle East",HUNGARY,341
+"IB Africa, Europe and Middle East",ICELAND,51
+"IB Africa, Europe and Middle East",IRAN,106
+"IB Africa, Europe and Middle East",IRAQ,84
+"IB Africa, Europe and Middle East",IRELAND,89
+"IB Africa, Europe and Middle East",ISLE OF MAN,37
+"IB Africa, Europe and Middle East",ISRAEL,168
+"IB Africa, Europe and Middle East",ITALY,1582
+"IB Africa, Europe and Middle East",JORDAN,914
+"IB Africa, Europe and Middle East",KAZAKHSTAN,388
+"IB Africa, Europe and Middle East",KENYA,505
+"IB Africa, Europe and Middle East",KOSOVO,13
+"IB Africa, Europe and Middle East",KUWAIT,623
+"IB Africa, Europe and Middle East",KYRGYZSTAN,29
+"IB Africa, Europe and Middle East",LATVIA,254
+"IB Africa, Europe and Middle East",LEBANON,442
+"IB Africa, Europe and Middle East",LESOTHO,100
+"IB Africa, Europe and Middle East",LITHUANIA,344
+"IB Africa, Europe and Middle East",LUXEMBOURG,211
+"IB Africa, Europe and Middle East",MADAGASCAR,18
+"IB Africa, Europe and Middle East",MALAWI,24
+"IB Africa, Europe and Middle East",MALI,28
+"IB Africa, Europe and Middle East",MALTA,94
+"IB Africa, Europe and Middle East",MAURITIUS,61
+"IB Africa, Europe and Middle East",MONACO,53
+"IB Africa, Europe and Middle East",MONTENEGRO,31
+"IB Africa, Europe and Middle East",MOROCCO,180
+"IB Africa, Europe and Middle East",MOZAMBIQUE,76
+"IB Africa, Europe and Middle East",NAMIBIA,35
+"IB Africa, Europe and Middle East",NETHERLANDS,4641
+"IB Africa, Europe and Middle East",NIGER,23
+"IB Africa, Europe and Middle East",NIGERIA,85
+"IB Africa, Europe and Middle East",NORTH MACEDONIA,119
+"IB Africa, Europe and Middle East",NORWAY,799
+"IB Africa, Europe and Middle East",OMAN,164
+"IB Africa, Europe and Middle East",PALESTINE,115
+"IB Africa, Europe and Middle East",POLAND,2373
+"IB Africa, Europe and Middle East",PORTUGAL,689
+"IB Africa, Europe and Middle East",QATAR,675
+"IB Africa, Europe and Middle East",ROMANIA,236
+"IB Africa, Europe and Middle East",RWANDA,120
+"IB Africa, Europe and Middle East",SAUDI ARABIA,692
+"IB Africa, Europe and Middle East",SENEGAL,262
+"IB Africa, Europe and Middle East",SERBIA,117
+"IB Africa, Europe and Middle East",SIERRA LEONE,10
+"IB Africa, Europe and Middle East",SLOVAKIA,121
+"IB Africa, Europe and Middle East",SLOVENIA,177
+"IB Africa, Europe and Middle East",SOUTH AFRICA,67
+"IB Africa, Europe and Middle East",SPAIN,6837
+"IB Africa, Europe and Middle East",SWEDEN,1247
+"IB Africa, Europe and Middle East",SWITZERLAND,2203
+"IB Africa, Europe and Middle East",TANZANIA,274
+"IB Africa, Europe and Middle East",TOGO,73
+"IB Africa, Europe and Middle East",TUNISIA,185
+"IB Africa, Europe and Middle East",TÜRKIYE,1837
+"IB Africa, Europe and Middle East",UGANDA,116
+"IB Africa, Europe and Middle East",UKRAINE,17
+"IB Africa, Europe and Middle East",UNITED ARAB EMIRATES,3278
+"IB Africa, Europe and Middle East",UNITED KINGDOM,5108
+"IB Africa, Europe and Middle East",UZBEKISTAN,82
+"IB Africa, Europe and Middle East",ZAMBIA,63
+"IB Africa, Europe and Middle East",ZIMBABWE,27
