@@ -17,24 +17,6 @@
     <img src="hl.png" alt="math test" style="width: 600px; height: auto;">
 </div>
 <main id="notebook"></main>
-<h3> About the code: </h3>
-  <p> 
-    
-    <ul>
-  <li>    Names: Map grabs the name and new set handles finding matches and removing duplicate entries in the set.</li>
-   <li> Datevalues: Sets up an array with the date mapped to each name and value. Array takes it and sections it into pairs [2022-11-01, map(5)] and attaches it to the same map. Map then takes the timestamp and alows it to still work as a time in js, but as a value for the inner map.
-Sort puts it in chronological order.</li>
-  <li>  Prev, next and nameframes : All allow for the graph to look smooth by pairing the data</li>
-    <li>  Rank: Sorts the courses so that it looks the same every time. This allows for sorting into the highest, lowest and middle positions.</li>
-  <li> Keyframes: This interpolates the data and allows it to be responsive.</li>
-  <li> bars - with responsivity: Creates an svg group called g for the bars. This rank is tied to d.name, has new rectangular elements starting with conditions from prev and move to the conditions as defined by next  (smoothing function)</li> </p>
-  <li>labels: This helps the labels transition smoothly over the graph life span. </li>
-  <li>textTween: Interpolate function estimates numbers that didn't exist in the original data set so that there is a smooth transition between years.Otherwise, it would be a rough jump every year.</li>
-  <li>  formatNumber: If I had numbers that needed a comma, this would insert one. It also rounds decimals to integers.</li>
-  <li>  ticker: This gives the text at the bottom and updates it with the transitions (formatDate & transition.end)</li>
-  <li>  color: Other than doing the basics, this allows for the colors to move with the categories.</li>
-    </ul>
-
   <script type="module">
 import {Runtime, Inspector} from "./runtime.js";
 import define from "./race/race.js";
